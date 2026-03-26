@@ -12,9 +12,6 @@
 4. [Usage](#usage)
 5. [File Structure](#file-structure)
 6. [Security Notes](#security-notes)
-7. [Screenshots](#screenshots)
-8. [Future Improvements](#future-improvements)
-9. [License](#license)
 
 ---
 
@@ -65,7 +62,9 @@ This is a **Python-based file manager** with enhanced features for secure file d
 git clone <your-repo-url>
 cd <repo-folder>
 ```
-Usage
+---
+
+##Usage
 The program displays the following menu:
 1. List files in current directory
 2. Delete a file (normal)
@@ -77,8 +76,9 @@ Enter the choice number to perform an action
 For deletions, the program shows the full file path and asks for confirmation
 Deleted files are logged automatically in delete_log.json
 
+---
 
-Security Notes
+##Security Notes
 Logging now uses JSON, avoiding unsafe pickle usage
 Secure deletion:
 Uses multiple overwrite passes
